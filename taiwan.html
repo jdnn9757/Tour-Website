@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jordan Travel Website</title>
+    <link rel="icon" href="img/airplane.png" type="image/png"> 
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <link rel="stylesheet"
+    href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+    <!---header design-->
+    <header>
+<a href="#" class="logo">Jor<span>dan</span></a>
+<ul class="navbar">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="./china.html">China</a></li>
+    <li><a href="./japan.html">Japan</a></li>
+    <li><a href="./taiwan.html">France</a></li>
+    <li><a href="./macau.html">England</a></li>
+    </ul>
+
+    <div class="h-right">
+        <a href="https://www.instagram.com/accounts/login/" target="_blank"><i class="ri-instagram-fill"></i></a>
+        <a href="https://www.facebook.com/login/" target="_blank"><i class="ri-facebook-box-fill"></i></a>
+        <a href="https://twitter.com/login" target="_blank"><i class="ri-twitter-x-line"></i></a>
+        <div class="bx bx-menu" id="menu-icon">
+    </div>
+    </div>
+    </header>
+    <!---home design-->
+    <section class="home">
+        <div class="home-text">
+            <video autoplay muted loop class="video-bg" onloadedmetadata="this.playbackRate=0.5;">
+                <source src="./img/francebg.mp4" type="video/mp4">
+            </video>
+            <h5>Let's</h5>
+            <h1>Travel to France.<br><span>Paris</span></h1>
+            <p>Paris, France's radiant capital, dazzles with art, architecture, and the iconic Eiffel Tower.</p>
+        <a href="#holiday" class="btn">More Details</a>
+        </div>
+    </section>
+    <!---image silders design-->
+   
+      <!---feature design-->
+<!--     <section class="feature">
+        <div class="feature-content">
+            <div class="row">
+                <div class="row-img">
+                    <img src="img/nap1.jpg">
+                </div>
+                <h4>Ski tours</h4>
+            </div>
+
+            <div class="row">
+                <div class="row-img">
+                    <img src="img/nap2.jpg">
+                </div>
+                <h4>Ski tours</h4>
+            </div>    
+        
+            <div class="row">
+                <div class="row-img">
+                    <img src="img/nap3.jpg">
+                </div>
+                <h4>Ski tours</h4>
+            </div>
+
+            <div class="row">
+                <div class="row-img">
+                    <img src="img/nap4.jpg">
+                </div>
+                <h4>Ski tours</h4>
+            </div>
+      
+            <div class="row">
+                <div class="row-img">
+                    <img src="img/nap5.jpg">
+                </div>
+                <h4>Ski tours</h4>
+            
+        </div>
+    </section> -->
+      <!---holiday design-->
+      <section class="holiday" id="holiday">
+          <div class="holiday-img">
+              <img src="img/francehistory.jpg">
+          </div>
+          <div class="holiday-text">
+            <h5>France Paris</h5>
+            <h2>History</h2>
+            <p>France's history spans from Celtic Gaul and Roman conquest to mighty monarchs, the revolutionary Republic, Napoleon's empire, and its role in two World Wars.
+            </p>
+            <a href="https://www.britannica.com/topic/history-of-France" class="btn" target="_blank">Read More</a>
+          </div>
+      </section>
+
+      <!---tour design-->
+      <section class="tour">
+          <div class="center-text">
+              <h2>Popular Tours</h2>
+          </div> 
+          <div class="tour-content">
+              <div class="box">
+                  <img src="img/paristower.jpg">
+                  <h6>France Paris</h6>
+                  <h4>Paris Tower</h4>
+              </div>
+            
+            <div class="box">
+                <img src="img/paristour1.jpg">
+                <h6>France Paris</h6>
+                <h4>Louvre Museum</h4>
+            </div>
+
+            <div class="box">
+                <img src="img/paristour2.jpg">
+                <h6>France Paris</h6>
+                <h4>Arc de Triomphe</h4>
+            </div>
+
+          </div> 
+<div class="center-btn">
+    <a href="https://www.intrepidtravel.com/en/france" class="btn" target="_blank">See Tours</a>
+</div>
+      </section>
+
+       <!---culture design-->
+       <section class="culture">
+           <div class="culture-text">
+               <h5>FRANCE CULTURE</h5>
+               <h2>Our culture here is very friendly to people</h2>
+               <p>French culture is globally revered for its cuisine, fashion, and art. It champions "l'art de vivre" — the art of living well — from cafés to philosophy.</p>
+               <a href="https://www.britannica.com/place/France/Cultural-life" class="btn" target="_blank">Read More</a>
+           </div>
+<div class="culture-img">
+    <img src="img/franceculture.jpeg">
+</div>
+       </section>
+   <!---newsletter design-->
+   <div class="footer-bg">
+    <section class="newsletter">
+        <div class="newsletter-content">
+            <div class="newsletter-text">
+                <h2>Ready to explore?</h2>
+                <p>Let's go on vacation, make your day!</p>
+            </div>
+            <form action="" onsubmit="handleSubmit(event)">
+                <input type="email" placeholder="Enter your email..." required>
+                <input type="submit" value="Get started" class="btn">
+            </form>
+        </div>
+    </section>
+      <!---footer design-->
+      <section class="footer">
+     <div class="footer-box">
+         <h3>Services</h3>
+         <a href="https://www.klook.com/en-HK/?campaignid=10495061892&adgroupid=104135811099&targetid=kwd-3063664836&matchtype=e&device=c&creative=607360890406&extensionid=&keyword=klook&loc_interest_ms=&loc_physical_ms=9198246&network=g&utm_content=campaignid_10495061892_adgroupid_104135811099&gad_source=1&gad_campaignid=10495061892&gbraid=0AAAAACa_CWyqWych6vxKwaXgWT7gfx5AJ&gclid=CjwKCAjwv5zEBhBwEiwAOg2YKChsBOSt8q34YLhZ89KY8LOfmGT7Dgw4wz0mwnzJClSYlwpFOTOCeRoCI0wQAvD_BwE" target="_blank">Klook</a>
+         <a href="https://www.expedia.com/" target="_blank">Expedia</a>
+         <a href="https://www.kayak.com.hk/?ispredir=true" target="_blank">Kayak</a>
+         <a href="https://www.viator.com/" target="_blank">Viator</a>
+     </div>
+ 
+     <div class="footer-box">
+         <h3>About</h3>
+         <a href="china.html">China</a>
+         <a href="japan.html">Japan</a>
+         <a href="taiwan.html">France</a>
+         <a href="macau.html">England</a>
+     </div>
+ 
+     <div class="footer-box">
+         <h3>Contact Us</h3>
+         <a href="https://mail.google.com/" target="_blank">travel@gmail.com</a>
+         <a href="https://wa.me/91239123" target="_blank">Whatsapp</a>
+     </div>
+ 
+     <div class="footer-box">
+         <h3>Social</h3>
+         <div class="social">
+            <a href="https://www.instagram.com/accounts/login/" target="_blank"><i class="ri-instagram-fill"></i></a>
+            <a href="https://www.facebook.com/login/" target="_blank"><i class="ri-facebook-box-fill"></i></a>
+            <a href="https://twitter.com/login" target="_blank"><i class="ri-twitter-x-line"></i></a>
+         </div>
+     </div>
+     
+      </section>
+     </div>
+
+        <!---copyright js file link-->
+        <div class="copyright">
+            <p>Copyright 2025 By Jordan Wong</p>
+        </div>
+    <!---custom js file link-->
+    <script src="js/script.js"></script>
+</body>
+</html>
